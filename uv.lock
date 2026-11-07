@@ -34,6 +34,12 @@ wheels = [
 ]
 
 [[package]]
+name = "asposestorage"
+version = "1.0.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/1a/85a4191b86c7b1d5cf18e5c6a3d5c7699d2fcdd78230f8d7a642dfa56ad1/asposestorage-1.0.2.tar.gz", hash = "sha256:99b5b18f041bee415fb5d80e794f7ca70c0c6271c6a4be18471baa1ce23a368b", size = 3027, upload-time = "2015-08-03T07:38:07.239Z" }
+
+[[package]]
 name = "certifi"
 version = "2026.10.19"
 source = { registry = "https://pypi.org/simple" }
@@ -379,6 +385,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "accelerate" },
+    { name = "asposestorage" },
     { name = "diffusers" },
     { name = "huggingface-hub" },
     { name = "marimo" },
@@ -392,6 +399,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "accelerate", specifier = ">=1.15.0" },
+    { name = "asposestorage", specifier = ">=1.0.2" },
     { name = "diffusers", specifier = ">=0.41.0" },
     { name = "huggingface-hub", specifier = ">=1.33.0" },
     { name = "marimo", specifier = ">=0.25.2" },
