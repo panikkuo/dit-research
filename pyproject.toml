@@ -26,3 +26,6 @@ build-backend = "uv_build"
 
 [tool.marimo.runtime]
 pythonpath = ["."]
+
+[tool.uv]
+package = false
