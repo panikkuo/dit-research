@@ -7,3 +7,6 @@ models/**/*.pt
 data
 generated/*.zip
 report
+task.md
+/VAE/sd-vae-ft-mse/diffusion_pytorch_model.bin
+/VAE/sd-vae-ft-mse/diffusion_pytorch_model.safetensors
