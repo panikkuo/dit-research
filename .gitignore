@@ -5,9 +5,7 @@ dist/
 wheels/
 *.egg-info
 .venv
-__marimo__
-*/__marimo__
-*/*/__marimo__
-*/*/*/__marimo__
-models
+**/__marimo__
+models/**/*.pt
 data
+generated
